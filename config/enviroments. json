@@ -1,0 +1,3 @@
+"servicename" "order-worker",
+"enviroment" "staging" "region": "us-east-1, "replica": 2
+"production": "region": "us-east-1 "replicas":4
